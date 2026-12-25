@@ -9,7 +9,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=550&lines=Hi%2C+I'm+Otavio+Emanoel;Backend+Software+Engineer;Software+Engineer+at+Yup+Chat;Systems+Development+Graduate;Fedora+Linux+User" alt="Typing SVG" />
 
   <p>
-    <strong>Backend-focused Software Engineer</strong> &nbsp;·&nbsp; Go &nbsp;·&nbsp; Rust &nbsp;·&nbsp; TypeScript
+    <strong>Backend-focused Software Engineer</strong> &nbsp;·&nbsp; Go &nbsp;·&nbsp; Java &nbsp;·&nbsp; TypeScript
   </p>
 
   <p>
@@ -55,7 +55,7 @@ var Profile = Engineer{
   <tr>
     <td width="160" valign="middle"><strong>Backend &amp; Systems</strong></td>
     <td width="96" align="center" valign="middle"><img src="https://cdn.simpleicons.org/go/00ADD8" width="28" height="28" alt="Go" title="Go" /><br /><sub>Go</sub></td>
-    <td width="96" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/rust/f4f4f5" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/rust/18181b" /><img src="https://cdn.simpleicons.org/rust/f4f4f5" width="28" height="28" alt="Rust" title="Rust" /></picture><br /><sub>Rust</sub></td>
+    <td width="96" align="center" valign="middle"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="28" height="28" alt="Java" title="Java" /><br /><sub>Java</sub></td>
     <td width="96" align="center" valign="middle"><img src="https://cdn.simpleicons.org/typescript/3178C6" width="28" height="28" alt="TypeScript" title="TypeScript" /><br /><sub>TypeScript</sub></td>
     <td width="96" align="center" valign="middle"><img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="28" height="28" alt="Node.js" title="Node.js" /><br /><sub>Node.js</sub></td>
     <td width="96" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/fastify/f4f4f5" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/fastify/18181b" /><img src="https://cdn.simpleicons.org/fastify/f4f4f5" width="28" height="28" alt="Fastify" title="Fastify" /></picture><br /><sub>Fastify</sub></td>
